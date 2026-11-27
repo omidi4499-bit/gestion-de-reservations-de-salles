@@ -1,0 +1,7 @@
+[2026-11-27 16:07:23] Utilisateur: admin@ecole.ma | Opération: AUTHENTIFICATION | Résultat: ÉCHEC
+[2026-11-27 16:10:37] Utilisateur: admin@ecole.ma | Opération: AUTHENTIFICATION | Résultat: ÉCHEC
+[2026-11-27 16:10:40] Utilisateur: admin@ecole.ma | Opération: AUTHENTIFICATION | Résultat: ÉCHEC
+[2026-11-27 16:13:58] Utilisateur: admin@ecole.ma | Opération: AUTHENTIFICATION | Résultat: ÉCHEC
+[2026-11-27 16:18:43] Utilisateur: admin@ecole.ma | Opération: AUTHENTIFICATION | Résultat: ÉCHEC
+[2026-11-27 16:19:38] Utilisateur: admin@ecole.ma | Opération: AUTHENTIFICATION | Résultat: ÉCHEC
+[2026-11-27 16:19:44] Utilisateur: admin@ecole.ma | Opération: AUTHENTIFICATION | Résultat: ÉCHEC

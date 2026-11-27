@@ -1,0 +1,3 @@
+[2026-11-27 17:05:38] Utilisateur: admin@ecole.ma | Opération: AUTHENTIFICATION | Résultat: SUCCÈS
+[2026-11-27 17:07:33] Utilisateur: admin@ecole.ma | Opération: AUTHENTIFICATION | Résultat: SUCCÈS
+[2026-11-27 17:07:43] Utilisateur: admin@ecole.ma | Opération: AJOUT_RESERVATION (Salle #1) | Résultat: CONFIRMÉE

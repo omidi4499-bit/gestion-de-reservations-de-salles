@@ -1,0 +1,4 @@
+# Copiez ce fichier vers db.properties (ou utilisez le bouton "Configurer MySQL..." dans le serveur)
+db.url=jdbc:mysql://localhost:3306/reservationdb?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.user=root
+db.password=
