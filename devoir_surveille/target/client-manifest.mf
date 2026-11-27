@@ -1,4 +1,0 @@
-Manifest-Version: 1.0
-Main-Class: local.roomreserve.client.DesktopClient
-Class-Path: lib/mysql-connector-j-9.3.0.jar
-

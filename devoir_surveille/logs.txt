@@ -1,2 +1,0 @@
-timestamp | user | operation | result
-2026-11-27T12:59:48.2868957+01:00 | system | server-start | SUCCESS listening on 127.0.0.1:5000
